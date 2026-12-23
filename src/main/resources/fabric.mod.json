@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "kozyclient",
+  "version": "1.0.0",
+  "name": "Kozy Client",
+  "description": "Kozy Client",
+  "authors": ["kozy"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["kozy.client.KozyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": ">=1.20 <1.21",
+    "java": ">=17"
+  }
+}
